@@ -1,4 +1,4 @@
-# Dual-Agent DQN for Dynamic FJSP
+# 双智能体 DQN 动态 FJSP（Dynamic Flexible Job-Shop Scheduling）
 
 动态柔性作业车间调度研究原型。合成实例含 4 台机器和 5 个初始订单，仿真时间达到 10 后加入第 6 个订单。完整调度包含 21 道工序。
 
